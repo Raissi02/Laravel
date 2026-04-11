@@ -68,9 +68,9 @@
     </div>
 
     <button type="submit"
-            class="w-full bg-accent hover:bg-yellow-500 text-white font-semibold py-3.5 rounded-xl transition text-sm">
+    class="w-full bg-yellow-400 hover:bg-yellow-500 text-black font-semibold py-3.5 rounded-xl transition-colors duration-200 text-sm shadow-sm hover:shadow-md focus:outline-none focus:ring-2 focus:ring-yellow-400 focus:ring-offset-2 active:scale-[0.98]">
         Créer mon compte
-    </button>
+    </button>   
 </form>
 
 @endsection
